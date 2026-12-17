@@ -1,4 +1,4 @@
-
+![Pratyusha Rai](github_profile_banner.jpg)
 # Pratyusha Rai
 
 ### Backend Developer in Progress | AI Enthusiast
